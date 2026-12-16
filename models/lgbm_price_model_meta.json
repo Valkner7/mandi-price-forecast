@@ -39,6 +39,7 @@
     "GarhShankar (Kotfatuhi)",
     "Ghanaur",
     "Giddarbaha",
+    "Goraya",
     "Gurdaspur",
     "Jagraon",
     "Jalalabad",
@@ -55,6 +56,7 @@
     "Lehra Gaga",
     "Ludhiana",
     "Machhiwara",
+    "Malerkotla",
     "Malout",
     "Mamdot",
     "Mansa",
@@ -159,14 +161,373 @@
     "is_observed_today"
   ],
   "series_start_date": "2023-06-06",
-  "trained_at": "2026-09-24T21:20:34.658866+00:00",
-  "backtest_mae": 142.893,
-  "naive_backtest_mae": 143.084,
-  "backtest_rmse": 288.933,
-  "naive_backtest_rmse": 291.992,
-  "crop_mandi_combinations_tested": 222,
-  "crop_mandi_win_rate_vs_naive": 0.464,
+  "trained_at": "2026-12-16T23:53:07.783395+00:00",
+  "backtest_mae": 301.214,
+  "naive_backtest_mae": 303.877,
+  "backtest_rmse": 516.954,
+  "naive_backtest_rmse": 524.868,
+  "crop_mandi_combinations_tested": 56,
+  "crop_mandi_win_rate_vs_naive": 0.2321,
+  "per_pair_accuracy": {
+    "Onion::Bathinda": {
+      "model_mae": 67.543,
+      "naive_mae": 0.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Dasuya": {
+      "model_mae": 566.667,
+      "naive_mae": 566.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Dera Bassi": {
+      "model_mae": 131.742,
+      "naive_mae": 133.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Dinanagar": {
+      "model_mae": 575.341,
+      "naive_mae": 600.0,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Doraha": {
+      "model_mae": 333.333,
+      "naive_mae": 333.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Garh Shankar": {
+      "model_mae": 66.667,
+      "naive_mae": 66.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::GarhShankar (Kotfatuhi)": {
+      "model_mae": 262.844,
+      "naive_mae": 266.667,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Jalalabad": {
+      "model_mae": 600.0,
+      "naive_mae": 600.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Jalandhar City(Jalandhar)": {
+      "model_mae": 433.333,
+      "naive_mae": 433.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Kharar": {
+      "model_mae": 378.557,
+      "naive_mae": 400.0,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Machhiwara": {
+      "model_mae": 564.522,
+      "naive_mae": 566.667,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Nabha": {
+      "model_mae": 933.174,
+      "naive_mae": 933.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Pathankot": {
+      "model_mae": 578.022,
+      "naive_mae": 600.0,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Patiala": {
+      "model_mae": 609.211,
+      "naive_mae": 633.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Quadian": {
+      "model_mae": 366.667,
+      "naive_mae": 366.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Rajpura": {
+      "model_mae": 533.333,
+      "naive_mae": 533.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Rampuraphul(Nabha Mandi)": {
+      "model_mae": 333.333,
+      "naive_mae": 333.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Rayya": {
+      "model_mae": 23.818,
+      "naive_mae": 45.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Sahnewal": {
+      "model_mae": 533.333,
+      "naive_mae": 533.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Onion::Samrala": {
+      "model_mae": 409.211,
+      "naive_mae": 433.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Onion::Sirhind": {
+      "model_mae": 978.562,
+      "naive_mae": 1000.0,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Potato::Bathinda": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Dasuya": {
+      "model_mae": 133.333,
+      "naive_mae": 133.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Dera Bassi": {
+      "model_mae": 100.0,
+      "naive_mae": 100.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Dinanagar": {
+      "model_mae": 0.0,
+      "naive_mae": 0.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Doraha": {
+      "model_mae": 50.0,
+      "naive_mae": 50.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Garh Shankar": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::GarhShankar (Kotfatuhi)": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Jalalabad": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Jalandhar City(Jalandhar)": {
+      "model_mae": 46.72,
+      "naive_mae": 46.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Kharar": {
+      "model_mae": 0.0,
+      "naive_mae": 0.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Machhiwara": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Nabha": {
+      "model_mae": 216.647,
+      "naive_mae": 216.667,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Potato::Pathankot": {
+      "model_mae": 100.0,
+      "naive_mae": 100.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Patiala": {
+      "model_mae": 166.667,
+      "naive_mae": 166.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Quadian": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Rampuraphul(Nabha Mandi)": {
+      "model_mae": 0.0,
+      "naive_mae": 0.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Samrala": {
+      "model_mae": 100.0,
+      "naive_mae": 100.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Sirhind": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Dasuya": {
+      "model_mae": 133.333,
+      "naive_mae": 133.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Dera Bassi": {
+      "model_mae": 101.136,
+      "naive_mae": 100.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Dinanagar": {
+      "model_mae": 166.667,
+      "naive_mae": 166.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Doraha": {
+      "model_mae": 300.0,
+      "naive_mae": 300.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Garh Shankar": {
+      "model_mae": 67.803,
+      "naive_mae": 66.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::GarhShankar (Kotfatuhi)": {
+      "model_mae": 431.759,
+      "naive_mae": 433.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Tomato::Jalalabad": {
+      "model_mae": 266.667,
+      "naive_mae": 266.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Jalandhar City(Jalandhar)": {
+      "model_mae": 66.667,
+      "naive_mae": 66.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Kharar": {
+      "model_mae": 166.667,
+      "naive_mae": 166.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Nabha": {
+      "model_mae": 333.93,
+      "naive_mae": 333.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Pathankot": {
+      "model_mae": 500.0,
+      "naive_mae": 500.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Patiala": {
+      "model_mae": 433.333,
+      "naive_mae": 433.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Quadian": {
+      "model_mae": 333.333,
+      "naive_mae": 333.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Rajpura": {
+      "model_mae": 200.0,
+      "naive_mae": 200.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Rampuraphul(Nabha Mandi)": {
+      "model_mae": 133.333,
+      "naive_mae": 133.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Rayya": {
+      "model_mae": 15.0,
+      "naive_mae": 15.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Tomato::Sirhind": {
+      "model_mae": 233.333,
+      "naive_mae": 233.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    }
+  },
+  "directional_accuracy": {
+    "overall_direction_accuracy": 0.3593,
+    "per_class": {
+      "rising": {
+        "precision": null,
+        "recall": 0.0,
+        "support": 101
+      },
+      "falling": {
+        "precision": 0.8,
+        "recall": 0.127,
+        "support": 126
+      },
+      "stable": {
+        "precision": 0.3312,
+        "recall": 0.972,
+        "support": 107
+      }
+    },
+    "n_test_rows": 334
+  },
   "backtest_days": 45,
   "val_days": 30,
-  "total_rows_at_train_time": 53660
+  "total_rows_at_train_time": 58154
 }
