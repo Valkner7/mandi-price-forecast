@@ -870,6 +870,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Bhindi(Ladies Finger),Rayya,635.0,
 2026-11-11,Bhindi(Ladies Finger),Rayya,632.0,
 2026-12-16,Bhindi(Ladies Finger),Rayya,600.0,
+2026-12-17,Bhindi(Ladies Finger),Rayya,598.0,
 2026-09-24,Bhindi(Ladies Finger),Samrala,2800.0,
 2026-10-19,Bhindi(Ladies Finger),Samrala,2500.0,
 2026-11-04,Bhindi(Ladies Finger),Samrala,2500.0,
@@ -1507,6 +1508,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-16,Brinjal,Nawan Shahar(Subzi Mandi),1200.0,
 2026-11-11,Brinjal,Nihal Singh Wala,1200.0,
 2026-11-17,Brinjal,Nihal Singh Wala,1000.0,
+2026-12-17,Brinjal,Nihal Singh Wala,1000.0,
 2026-09-09,Brinjal,Noor Mehal,1200.0,
 2026-09-10,Brinjal,Noor Mehal,1400.0,
 2026-09-23,Brinjal,Noor Mehal,1500.0,
@@ -1571,6 +1573,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Brinjal,Rayya,1240.0,
 2026-11-11,Brinjal,Rayya,1238.0,
 2026-12-16,Brinjal,Rayya,1420.0,
+2026-12-17,Brinjal,Rayya,1210.0,
 2026-09-09,Brinjal,Ropar,2000.0,
 2026-09-10,Brinjal,Ropar,1800.0,
 2026-09-23,Brinjal,Ropar,2000.0,
@@ -1753,6 +1756,7 @@ date,crop,mandi,price,arrival_qty
 2026-09-24,Cabbage,Nawan Shahar(Subzi Mandi),2300.0,
 2026-10-23,Cabbage,Nawan Shahar(Subzi Mandi),1530.0,
 2026-12-16,Cabbage,Nawan Shahar(Subzi Mandi),800.0,
+2026-12-17,Cabbage,Nihal Singh Wala,1200.0,
 2026-09-10,Cabbage,Pathankot,1900.0,
 2026-10-19,Cabbage,Pathankot,1400.0,
 2026-11-11,Cabbage,Pathankot,1600.0,
@@ -2007,6 +2011,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-19,Capsicum,Nihal Singh Wala,4600.0,
 2026-11-11,Capsicum,Nihal Singh Wala,4200.0,
 2026-11-17,Capsicum,Nihal Singh Wala,4200.0,
+2026-12-17,Capsicum,Nihal Singh Wala,3000.0,
 2026-09-10,Capsicum,Pathankot,3500.0,
 2026-11-04,Capsicum,Pathankot,3600.0,
 2026-12-16,Capsicum,Pathankot,2000.0,
@@ -2207,6 +2212,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-16,Carrot,Nawan Shahar(Subzi Mandi),1800.0,
 2026-11-11,Carrot,Nihal Singh Wala,3000.0,
 2026-11-17,Carrot,Nihal Singh Wala,2200.0,
+2026-12-17,Carrot,Nihal Singh Wala,2000.0,
 2026-12-16,Carrot,Noor Mehal,1600.0,
 2026-11-04,Carrot,Pathankot,3200.0,
 2026-12-16,Carrot,Pathankot,1900.0,
@@ -2247,6 +2253,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-11,Carrot,Rampuraphul(Nabha Mandi),2500.0,
 2026-12-16,Carrot,Rampuraphul(Nabha Mandi),1500.0,
 2026-12-16,Carrot,Rayya,1610.0,
+2026-12-17,Carrot,Rayya,1625.0,
 2026-09-23,Carrot,Ropar,2400.0,
 2026-09-24,Carrot,Ropar,2200.0,
 2026-10-19,Carrot,Ropar,2500.0,
@@ -2555,6 +2562,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-19,Cauliflower,Nihal Singh Wala,3200.0,
 2026-11-11,Cauliflower,Nihal Singh Wala,1000.0,
 2026-11-17,Cauliflower,Nihal Singh Wala,500.0,
+2026-12-17,Cauliflower,Nihal Singh Wala,600.0,
 2026-09-23,Cauliflower,Noor Mehal,2200.0,
 2026-09-24,Cauliflower,Noor Mehal,2200.0,
 2026-10-19,Cauliflower,Noor Mehal,2200.0,
@@ -2628,6 +2636,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Cauliflower,Rayya,1165.0,
 2026-11-11,Cauliflower,Rayya,3130.0,
 2026-12-16,Cauliflower,Rayya,2858.0,
+2026-12-17,Cauliflower,Rayya,2750.0,
 2026-09-09,Cauliflower,Ropar,4000.0,
 2026-09-10,Cauliflower,Ropar,4200.0,
 2026-09-23,Cauliflower,Ropar,4000.0,
@@ -3095,6 +3104,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-19,Cucumbar(Kheera),Nihal Singh Wala,2200.0,
 2026-11-11,Cucumbar(Kheera),Nihal Singh Wala,1800.0,
 2026-11-17,Cucumbar(Kheera),Nihal Singh Wala,2000.0,
+2026-12-17,Cucumbar(Kheera),Nihal Singh Wala,3000.0,
 2026-08-17,Cucumbar(Kheera),Patran,2370.0,
 2026-09-09,Cucumbar(Kheera),Patran,2560.0,
 2026-09-23,Cucumbar(Kheera),Patran,2250.0,
@@ -3967,6 +3977,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-19,Green Chilli,Nihal Singh Wala,3600.0,
 2026-11-11,Green Chilli,Nihal Singh Wala,3500.0,
 2026-11-17,Green Chilli,Nihal Singh Wala,3500.0,
+2026-12-17,Green Chilli,Nihal Singh Wala,3000.0,
 2026-09-09,Green Chilli,Noor Mehal,1500.0,
 2026-09-10,Green Chilli,Noor Mehal,1300.0,
 2026-09-09,Green Chilli,Pathankot,2300.0,
@@ -4030,6 +4041,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Green Chilli,Rayya,1025.0,
 2026-11-11,Green Chilli,Rayya,1024.0,
 2026-12-16,Green Chilli,Rayya,948.0,
+2026-12-17,Green Chilli,Rayya,950.0,
 2026-09-09,Green Chilli,Ropar,3200.0,
 2026-09-10,Green Chilli,Ropar,3200.0,
 2026-09-23,Green Chilli,Ropar,3600.0,
@@ -16609,6 +16621,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-19,Onion,Nihal Singh Wala,5000.0,
 2026-11-11,Onion,Nihal Singh Wala,4200.0,
 2026-11-17,Onion,Nihal Singh Wala,4200.0,
+2026-12-17,Onion,Nihal Singh Wala,3500.0,
 2026-07-16,Onion,Noor Mehal,2200.0,0.22
 2026-08-05,Onion,Noor Mehal,2000.0,0.22
 2026-08-06,Onion,Noor Mehal,2000.0,0.15
@@ -20541,6 +20554,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Onion,Rayya,4050.0,
 2026-11-11,Onion,Rayya,4070.0,
 2026-12-16,Onion,Rayya,4005.0,
+2026-12-17,Onion,Rayya,4000.0,
 2025-11-10,Onion,Ropar,1800.0,105.0
 2025-11-11,Onion,Ropar,1600.0,60.0
 2025-11-12,Onion,Ropar,1600.0,5.0
@@ -24077,6 +24091,7 @@ date,crop,mandi,price,arrival_qty
 2026-09-23,Peas Wet,Muktsar,10000.0,
 2026-09-24,Peas Wet,Muktsar,10000.0,
 2026-11-17,Peas Wet,Nihal Singh Wala,4200.0,
+2026-12-17,Peas Wet,Nihal Singh Wala,2000.0,
 2026-08-17,Peas Wet,Patran,7310.0,
 2026-09-09,Peas Wet,Patran,5260.0,
 2026-09-23,Peas Wet,Patran,8565.0,
@@ -37101,6 +37116,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-19,Potato,Nihal Singh Wala,500.0,
 2026-11-11,Potato,Nihal Singh Wala,500.0,
 2026-11-17,Potato,Nihal Singh Wala,500.0,
+2026-12-17,Potato,Nihal Singh Wala,600.0,
 2025-11-24,Potato,Pathankot,1200.0,78.1
 2025-11-26,Potato,Pathankot,1200.0,78.1
 2025-11-27,Potato,Pathankot,1100.0,18.6
@@ -41146,6 +41162,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-29,Potato,Rayya,720.0,
 2026-11-04,Potato,Rayya,715.0,
 2026-12-16,Potato,Rayya,675.0,
+2026-12-17,Potato,Rayya,670.0,
 2025-11-07,Potato,Ropar,1200.0,175.0
 2025-11-10,Potato,Ropar,1200.0,160.0
 2025-11-11,Potato,Ropar,1200.0,130.0
@@ -44693,6 +44710,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-16,Raddish,Nawan Shahar(Subzi Mandi),1450.0,
 2026-11-11,Raddish,Nihal Singh Wala,700.0,
 2026-11-17,Raddish,Nihal Singh Wala,800.0,
+2026-12-17,Raddish,Nihal Singh Wala,800.0,
 2026-09-09,Raddish,Noor Mehal,1600.0,
 2026-09-10,Raddish,Noor Mehal,1700.0,
 2026-09-23,Raddish,Noor Mehal,1800.0,
@@ -44754,6 +44772,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Raddish,Rayya,2020.0,
 2026-11-11,Raddish,Rayya,2015.0,
 2026-12-16,Raddish,Rayya,1955.0,
+2026-12-17,Raddish,Rayya,1958.0,
 2026-09-23,Raddish,Ropar,3200.0,
 2026-09-24,Raddish,Ropar,3200.0,
 2026-10-19,Raddish,Ropar,1200.0,
@@ -53883,6 +53902,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-19,Tomato,Nihal Singh Wala,2800.0,
 2026-11-11,Tomato,Nihal Singh Wala,2000.0,
 2026-11-17,Tomato,Nihal Singh Wala,2000.0,
+2026-12-17,Tomato,Nihal Singh Wala,2000.0,
 2026-06-26,Tomato,Noor Mehal,2400.0,0.2
 2026-06-27,Tomato,Noor Mehal,2200.0,0.22
 2026-06-29,Tomato,Noor Mehal,2200.0,0.22
@@ -56304,6 +56324,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Tomato,Rayya,675.0,
 2026-11-11,Tomato,Rayya,672.0,
 2026-12-16,Tomato,Rayya,635.0,
+2026-12-17,Tomato,Rayya,635.0,
 2025-11-22,Tomato,Ropar,5500.0,7.0
 2025-11-25,Tomato,Ropar,6500.0,5.0
 2025-11-26,Tomato,Ropar,6200.0,7.0
