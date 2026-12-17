@@ -161,13 +161,13 @@
     "is_observed_today"
   ],
   "series_start_date": "2023-06-06",
-  "trained_at": "2026-12-16T23:53:07.783395+00:00",
-  "backtest_mae": 301.214,
-  "naive_backtest_mae": 303.877,
-  "backtest_rmse": 516.954,
-  "naive_backtest_rmse": 524.868,
-  "crop_mandi_combinations_tested": 56,
-  "crop_mandi_win_rate_vs_naive": 0.2321,
+  "trained_at": "2026-12-17T01:44:47.156709+00:00",
+  "backtest_mae": 298.082,
+  "naive_backtest_mae": 300.897,
+  "backtest_rmse": 513.548,
+  "naive_backtest_rmse": 521.628,
+  "crop_mandi_combinations_tested": 60,
+  "crop_mandi_win_rate_vs_naive": 0.2333,
   "per_pair_accuracy": {
     "Onion::Bathinda": {
       "model_mae": 67.543,
@@ -241,6 +241,12 @@
       "beat_naive": true,
       "n_test_rows": 3
     },
+    "Onion::Nihal Singh Wala": {
+      "model_mae": 477.486,
+      "naive_mae": 500.0,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
     "Onion::Pathankot": {
       "model_mae": 578.022,
       "naive_mae": 600.0,
@@ -272,10 +278,10 @@
       "n_test_rows": 3
     },
     "Onion::Rayya": {
-      "model_mae": 23.818,
-      "naive_mae": 45.333,
+      "model_mae": 19.113,
+      "naive_mae": 35.25,
       "beat_naive": true,
-      "n_test_rows": 3
+      "n_test_rows": 4
     },
     "Onion::Sahnewal": {
       "model_mae": 533.333,
@@ -367,6 +373,12 @@
       "beat_naive": true,
       "n_test_rows": 3
     },
+    "Potato::Nihal Singh Wala": {
+      "model_mae": 33.333,
+      "naive_mae": 33.333,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
     "Potato::Pathankot": {
       "model_mae": 100.0,
       "naive_mae": 100.0,
@@ -388,6 +400,12 @@
     "Potato::Rampuraphul(Nabha Mandi)": {
       "model_mae": 0.0,
       "naive_mae": 0.0,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
+    "Potato::Rayya": {
+      "model_mae": 16.667,
+      "naive_mae": 16.667,
       "beat_naive": false,
       "n_test_rows": 3
     },
@@ -463,6 +481,12 @@
       "beat_naive": false,
       "n_test_rows": 3
     },
+    "Tomato::Nihal Singh Wala": {
+      "model_mae": 266.667,
+      "naive_mae": 266.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
     "Tomato::Pathankot": {
       "model_mae": 500.0,
       "naive_mae": 500.0,
@@ -494,10 +518,10 @@
       "n_test_rows": 3
     },
     "Tomato::Rayya": {
-      "model_mae": 15.0,
-      "naive_mae": 15.0,
+      "model_mae": 11.25,
+      "naive_mae": 11.25,
       "beat_naive": false,
-      "n_test_rows": 3
+      "n_test_rows": 4
     },
     "Tomato::Sirhind": {
       "model_mae": 233.333,
@@ -507,27 +531,27 @@
     }
   },
   "directional_accuracy": {
-    "overall_direction_accuracy": 0.3593,
+    "overall_direction_accuracy": 0.3676,
     "per_class": {
       "rising": {
         "precision": null,
         "recall": 0.0,
-        "support": 101
+        "support": 102
       },
       "falling": {
-        "precision": 0.8,
-        "recall": 0.127,
-        "support": 126
+        "precision": 0.8095,
+        "recall": 0.1339,
+        "support": 127
       },
       "stable": {
-        "precision": 0.3312,
-        "recall": 0.972,
-        "support": 107
+        "precision": 0.3386,
+        "recall": 0.973,
+        "support": 111
       }
     },
-    "n_test_rows": 334
+    "n_test_rows": 340
   },
   "backtest_days": 45,
   "val_days": 30,
-  "total_rows_at_train_time": 58154
+  "total_rows_at_train_time": 58175
 }
