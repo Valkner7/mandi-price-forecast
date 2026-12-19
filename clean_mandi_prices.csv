@@ -219,6 +219,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-29,Apple,Mukerian(Talwara),9000.0,
 2026-11-11,Apple,Mukerian(Talwara),8000.0,
 2026-12-16,Apple,Mukerian(Talwara),10000.0,
+2026-12-19,Apple,Mukerian(Talwara),9000.0,
 2026-09-23,Apple,Muktsar,11000.0,
 2026-09-24,Apple,Muktsar,11500.0,
 2026-08-17,Apple,Nabha,6500.0,
@@ -565,6 +566,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-29,Banana,Mukerian(Talwara),3000.0,
 2026-11-11,Banana,Mukerian(Talwara),3000.0,
 2026-12-16,Banana,Mukerian(Talwara),2500.0,
+2026-12-19,Banana,Mukerian(Talwara),2500.0,
 2026-09-23,Banana,Muktsar,3000.0,
 2026-09-24,Banana,Muktsar,3000.0,
 2026-08-17,Banana,Nabha,2300.0,
@@ -2367,6 +2369,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-16,Carrot,Mukerian,1800.0,
 2026-12-17,Carrot,Mukerian,2000.0,
 2026-12-16,Carrot,Mukerian(Talwara),2500.0,
+2026-12-19,Carrot,Mukerian(Talwara),3000.0,
 2026-09-23,Carrot,Muktsar,2400.0,
 2026-09-24,Carrot,Muktsar,2400.0,
 2026-12-16,Carrot,Nakodar,1200.0,
@@ -2750,6 +2753,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-29,Cauliflower,Mukerian(Talwara),3500.0,
 2026-11-11,Cauliflower,Mukerian(Talwara),1200.0,
 2026-12-16,Cauliflower,Mukerian(Talwara),1200.0,
+2026-12-19,Cauliflower,Mukerian(Talwara),1500.0,
 2026-09-23,Cauliflower,Muktsar,3600.0,
 2026-09-24,Cauliflower,Muktsar,3600.0,
 2026-08-17,Cauliflower,Nabha,3300.0,
@@ -3513,6 +3517,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-29,Field Pea,Mukerian(Talwara),8000.0,
 2026-11-11,Field Pea,Mukerian(Talwara),8000.0,
 2026-12-16,Field Pea,Mukerian(Talwara),2500.0,
+2026-12-19,Field Pea,Mukerian(Talwara),2800.0,
 2026-09-09,Field Pea,Nawan Shahar(Subzi Mandi),8800.0,
 2026-09-24,Field Pea,Nawan Shahar(Subzi Mandi),11600.0,
 2026-10-23,Field Pea,Nawan Shahar(Subzi Mandi),7300.0,
@@ -15849,6 +15854,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-29,Onion,Mukerian(Talwara),4000.0,
 2026-11-11,Onion,Mukerian(Talwara),4400.0,
 2026-12-16,Onion,Mukerian(Talwara),3000.0,
+2026-12-19,Onion,Mukerian(Talwara),3000.0,
 2025-11-08,Onion,Muktsar,1000.0,2.0
 2025-11-10,Onion,Muktsar,900.0,1.6
 2025-11-11,Onion,Muktsar,900.0,1.6
@@ -36260,6 +36266,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-29,Potato,Mukerian(Talwara),1200.0,
 2026-11-11,Potato,Mukerian(Talwara),1200.0,
 2026-12-16,Potato,Mukerian(Talwara),1500.0,
+2026-12-19,Potato,Mukerian(Talwara),1500.0,
 2025-11-08,Potato,Muktsar,950.0,1.8
 2025-11-10,Potato,Muktsar,900.0,1.8
 2025-11-11,Potato,Muktsar,900.0,2.0
@@ -45320,6 +45327,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Raddish,Mukerian,900.0,
 2026-10-29,Raddish,Mukerian(Talwara),2200.0,
 2026-11-11,Raddish,Mukerian(Talwara),2000.0,
+2026-12-19,Raddish,Mukerian(Talwara),1200.0,
 2026-08-17,Raddish,Nabha,2000.0,
 2026-09-10,Raddish,Nabha,1300.0,
 2026-09-23,Raddish,Nabha,1100.0,
@@ -53717,6 +53725,7 @@ date,crop,mandi,price,arrival_qty
 2026-10-23,Tomato,Mukerian(Talwara),2500.0,
 2026-10-29,Tomato,Mukerian(Talwara),2500.0,
 2026-12-16,Tomato,Mukerian(Talwara),2500.0,
+2026-12-19,Tomato,Mukerian(Talwara),2500.0,
 2025-11-08,Tomato,Muktsar,1100.0,0.09
 2025-11-10,Tomato,Muktsar,1100.0,0.09
 2025-11-11,Tomato,Muktsar,1100.0,0.09
@@ -58830,6 +58839,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-17,Turnip,Lohian Khas,800.0,
 2026-12-16,Turnip,Lohian Khas,800.0,
 2026-12-17,Turnip,Lohian Khas,800.0,
+2026-12-19,Turnip,Mukerian(Talwara),1400.0,
 2026-12-16,Turnip,Nawan Shahar(Subzi Mandi),1800.0,
 2026-11-11,Turnip,Noor Mehal,1200.0,
 2026-11-17,Turnip,Noor Mehal,1200.0,
