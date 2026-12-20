@@ -161,14 +161,20 @@
     "is_observed_today"
   ],
   "series_start_date": "2023-06-06",
-  "trained_at": "2026-12-19T21:01:34.946073+00:00",
-  "backtest_mae": 295.424,
-  "naive_backtest_mae": 298.861,
-  "backtest_rmse": 535.724,
-  "naive_backtest_rmse": 545.046,
-  "crop_mandi_combinations_tested": 79,
-  "crop_mandi_win_rate_vs_naive": 0.2658,
+  "trained_at": "2026-12-20T21:18:17.935998+00:00",
+  "backtest_mae": 286.881,
+  "naive_backtest_mae": 290.162,
+  "backtest_rmse": 525.452,
+  "naive_backtest_rmse": 534.584,
+  "crop_mandi_combinations_tested": 88,
+  "crop_mandi_win_rate_vs_naive": 0.2841,
   "per_pair_accuracy": {
+    "Onion::Ahmedgarh": {
+      "model_mae": 293.562,
+      "naive_mae": 320.0,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
     "Onion::Bassi Pathana": {
       "model_mae": 666.667,
       "naive_mae": 666.667,
@@ -259,6 +265,12 @@
       "beat_naive": true,
       "n_test_rows": 3
     },
+    "Onion::Mansa": {
+      "model_mae": 668.869,
+      "naive_mae": 666.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
     "Onion::Morinda": {
       "model_mae": 183.209,
       "naive_mae": 183.333,
@@ -302,16 +314,16 @@
       "n_test_rows": 3
     },
     "Onion::Rajpura": {
-      "model_mae": 333.333,
-      "naive_mae": 333.333,
-      "beat_naive": false,
-      "n_test_rows": 3
-    },
-    "Onion::Rampuraphul(Nabha Mandi)": {
-      "model_mae": 325.108,
-      "naive_mae": 325.0,
+      "model_mae": 287.5,
+      "naive_mae": 287.5,
       "beat_naive": false,
       "n_test_rows": 4
+    },
+    "Onion::Rampuraphul(Nabha Mandi)": {
+      "model_mae": 320.004,
+      "naive_mae": 320.0,
+      "beat_naive": false,
+      "n_test_rows": 5
     },
     "Onion::Rayya": {
       "model_mae": 6.363,
@@ -326,14 +338,26 @@
       "n_test_rows": 4
     },
     "Onion::Tanda Urmur": {
-      "model_mae": 1000.0,
-      "naive_mae": 1000.0,
+      "model_mae": 750.0,
+      "naive_mae": 750.0,
+      "beat_naive": false,
+      "n_test_rows": 4
+    },
+    "Onion::Tarantaran": {
+      "model_mae": 301.6,
+      "naive_mae": 300.0,
       "beat_naive": false,
       "n_test_rows": 3
     },
     "Onion::Zira": {
       "model_mae": 708.302,
       "naive_mae": 733.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Potato::Ahmedgarh": {
+      "model_mae": 232.683,
+      "naive_mae": 233.333,
       "beat_naive": true,
       "n_test_rows": 3
     },
@@ -427,6 +451,12 @@
       "beat_naive": false,
       "n_test_rows": 3
     },
+    "Potato::Mansa": {
+      "model_mae": 377.694,
+      "naive_mae": 378.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
     "Potato::Morinda": {
       "model_mae": 38.368,
       "naive_mae": 38.333,
@@ -469,11 +499,17 @@
       "beat_naive": false,
       "n_test_rows": 3
     },
+    "Potato::Rajpura": {
+      "model_mae": 17.133,
+      "naive_mae": 16.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
     "Potato::Rampuraphul(Nabha Mandi)": {
       "model_mae": 0.0,
       "naive_mae": 0.0,
       "beat_naive": false,
-      "n_test_rows": 4
+      "n_test_rows": 5
     },
     "Potato::Rayya": {
       "model_mae": 15.333,
@@ -482,14 +518,26 @@
       "n_test_rows": 3
     },
     "Potato::Tanda Urmur": {
-      "model_mae": 66.908,
-      "naive_mae": 66.667,
+      "model_mae": 75.362,
+      "naive_mae": 75.0,
+      "beat_naive": false,
+      "n_test_rows": 4
+    },
+    "Potato::Tarantaran": {
+      "model_mae": 80.0,
+      "naive_mae": 80.0,
       "beat_naive": false,
       "n_test_rows": 3
     },
     "Potato::Zira": {
       "model_mae": 132.744,
       "naive_mae": 133.333,
+      "beat_naive": true,
+      "n_test_rows": 3
+    },
+    "Tomato::Ahmedgarh": {
+      "model_mae": 442.176,
+      "naive_mae": 443.333,
       "beat_naive": true,
       "n_test_rows": 3
     },
@@ -583,6 +631,12 @@
       "beat_naive": true,
       "n_test_rows": 3
     },
+    "Tomato::Mansa": {
+      "model_mae": 668.727,
+      "naive_mae": 666.667,
+      "beat_naive": false,
+      "n_test_rows": 3
+    },
     "Tomato::Morinda": {
       "model_mae": 568.17,
       "naive_mae": 566.667,
@@ -614,16 +668,16 @@
       "n_test_rows": 3
     },
     "Tomato::Rajpura": {
-      "model_mae": 183.333,
-      "naive_mae": 183.333,
-      "beat_naive": false,
-      "n_test_rows": 3
-    },
-    "Tomato::Rampuraphul(Nabha Mandi)": {
-      "model_mae": 50.0,
-      "naive_mae": 50.0,
+      "model_mae": 162.5,
+      "naive_mae": 162.5,
       "beat_naive": false,
       "n_test_rows": 4
+    },
+    "Tomato::Rampuraphul(Nabha Mandi)": {
+      "model_mae": 80.0,
+      "naive_mae": 80.0,
+      "beat_naive": false,
+      "n_test_rows": 5
     },
     "Tomato::Rayya": {
       "model_mae": 10.75,
@@ -632,10 +686,10 @@
       "n_test_rows": 4
     },
     "Tomato::Tanda Urmur": {
-      "model_mae": 200.0,
-      "naive_mae": 200.0,
+      "model_mae": 150.412,
+      "naive_mae": 150.0,
       "beat_naive": false,
-      "n_test_rows": 3
+      "n_test_rows": 4
     },
     "Tomato::Zira": {
       "model_mae": 500.0,
@@ -645,27 +699,27 @@
     }
   },
   "directional_accuracy": {
-    "overall_direction_accuracy": 0.3765,
+    "overall_direction_accuracy": 0.3779,
     "per_class": {
       "rising": {
         "precision": null,
         "recall": 0.0,
-        "support": 118
+        "support": 124
       },
       "falling": {
         "precision": 0.8571,
-        "recall": 0.1529,
-        "support": 157
+        "recall": 0.1491,
+        "support": 161
       },
       "stable": {
-        "precision": 0.3412,
-        "recall": 0.9701,
-        "support": 134
+        "precision": 0.3442,
+        "recall": 0.9716,
+        "support": 141
       }
     },
-    "n_test_rows": 409
+    "n_test_rows": 426
   },
   "backtest_days": 45,
   "val_days": 30,
-  "total_rows_at_train_time": 59225
+  "total_rows_at_train_time": 59327
 }
