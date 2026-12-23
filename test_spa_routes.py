@@ -33,6 +33,9 @@ check("GET /nearby returns 200", nearby.status_code == 200, nearby.status_code)
 check("GET /nearby serves the same index.html as /", nearby.text == index.text)
 check("HEAD /nearby works (uptime monitors)", c.head("/nearby").status_code == 200)
 
+for page in ("/profit", "/storage"):
+    check(f"GET {page} returns 200", c.get(page).status_code == 200)
+
 api = c.get("/api/nearby-mandis", params={"lat": 31.33, "lon": 75.57})
 check("API route /api/nearby-mandis is not shadowed", api.headers.get("content-type", "").startswith("application/json"),
       api.headers.get("content-type"))

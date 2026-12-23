@@ -38,3 +38,17 @@ export function getNearbyMandis(lat, lon, limit = 22, crop) {
   if (crop) params.set('crop', crop);
   return fetchJSON(`/api/nearby-mandis?${params.toString()}`);
 }
+
+export async function postJSON(url, data) {
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(data),
+  });
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const d = body.detail;
+    throw new Error(Array.isArray(d) ? d.map((e) => `${e.loc.at(-1)}: ${e.msg}`).join('; ') : d || `Request failed (${res.status})`);
+  }
+  return body;
+}

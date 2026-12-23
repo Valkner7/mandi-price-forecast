@@ -1,0 +1,9 @@
+.sell-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 14px; align-items: end; }
+.sell-grid label { display: grid; gap: 4px; font-size: 13px; }
+.sell-grid input.selector { width: 100%; box-sizing: border-box; }
+.sell-go { background: var(--leaf); color: #fff; }
+.sell-warn { color: var(--brick); }
+.sell-scroll { overflow-x: auto; }
+.sell-table { width: 100%; border-collapse: collapse; }
+.sell-table th, .sell-table td { text-align: left; padding: 8px; border-bottom: 1px solid var(--hairline); }
+.sell-best { background: var(--leaf-tint); font-weight: 600; }

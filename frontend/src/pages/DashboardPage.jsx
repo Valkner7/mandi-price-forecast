@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useEffect, useRef, useState } from 'react';
 import Sidebar from '../components/Sidebar';
 import StatusBanner from '../components/StatusBanner';
@@ -215,7 +216,7 @@ export default function DashboardPage() {
         <div className="panel">
           <div className="panel-header">
             <div>
-              <div className="panel-title">Price trend &amp; forecast</div>
+              <div className="panel-title">{t('Price trend &amp; forecast')}</div>
               <div className="panel-sub">Recent actual price, joined to the 7-day forecast</div>
             </div>
             <div className="legend-row">
@@ -240,7 +241,7 @@ export default function DashboardPage() {
           <div className="panel">
             <div className="panel-header">
               <div>
-                <div className="panel-title">Top gainers</div>
+                <div className="panel-title">{t('Top gainers')}</div>
                 <div className="panel-sub">Largest projected 7-day increases</div>
               </div>
             </div>
@@ -249,7 +250,7 @@ export default function DashboardPage() {
           <div className="panel">
             <div className="panel-header">
               <div>
-                <div className="panel-title">Top losers</div>
+                <div className="panel-title">{t('Top losers')}</div>
                 <div className="panel-sub">Largest projected 7-day declines</div>
               </div>
             </div>
@@ -260,7 +261,7 @@ export default function DashboardPage() {
         <div className="panel">
           <div className="panel-header">
             <div>
-              <div className="panel-title">Alerts</div>
+              <div className="panel-title">{t('Alerts')}</div>
               <div className="panel-sub">Biggest projected moves across tracked markets</div>
             </div>
           </div>

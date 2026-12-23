@@ -48,7 +48,11 @@ app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 # "/nearby" is a client-side React Router page. Without this alias it only
 # worked when reached by clicking the sidebar link; reloading it or opening
 # a shared link hit the server directly and got a 404 JSON error.
+@app.api_route("/mandibol", methods=["GET", "HEAD"])
+@app.api_route("/forecast", methods=["GET", "HEAD"])
 @app.api_route("/nearby", methods=["GET", "HEAD"])
+@app.api_route("/profit", methods=["GET", "HEAD"])
+@app.api_route("/storage", methods=["GET", "HEAD"])
 @app.api_route("/", methods=["GET", "HEAD"])
 async def read_index():
     index_path = BASE_DIR / "static" / "dashboard" / "index.html"
@@ -233,6 +237,9 @@ from routers.predict import (  # noqa: E402, F401  (re-exports; see comment abov
     _warm_trends_cache,
 )
 app.include_router(predict_router)
+
+from routers.profit import router as profit_router  # noqa: E402
+app.include_router(profit_router)
 
 # Tier 4: GET /status plus a startup self-test of the trained model. Imported
 # and registered here, BEFORE the trends warm-up hook below, so a model that

@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { useEffect, useState } from 'react';
 import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
 import L from 'leaflet';
@@ -168,7 +169,7 @@ export default function NearbyPage() {
               ))}
             </select>
             <button className="locate-btn" disabled={locating} onClick={locate}>
-              Use my location
+              {t('Use my location')}
             </button>
           </div>
         </div>
@@ -178,7 +179,7 @@ export default function NearbyPage() {
         <div className="panel map-panel">
           <div className="panel-header">
             <div>
-              <div className="panel-title">Map</div>
+              <div className="panel-title">{t('Map')}</div>
               <div className="panel-sub">{mapSub}</div>
             </div>
           </div>
@@ -224,7 +225,7 @@ export default function NearbyPage() {
         <div className="panel">
           <div className="panel-header">
             <div>
-              <div className="panel-title">Closest markets</div>
+              <div className="panel-title">{t('Closest markets')}</div>
               <div className="panel-sub">{listSub}</div>
             </div>
           </div>
