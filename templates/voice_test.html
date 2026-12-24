@@ -528,7 +528,7 @@ async function askQuestion(question) {
             language: currentLanguage()
         });
 
-        const response = await fetch(`/voice-advisory?${params.toString()}`, { method: "POST" });
+        const response = await fetch(`/web/voice-advisory?${params.toString()}`, { method: "POST" });
 
         if (!response.ok) {
             const error = await response.text();

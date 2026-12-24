@@ -1712,6 +1712,17 @@ def voice_advisory(
     )
 
 
+@router.post("/web/voice-advisory")
+@limiter.limit("30/minute", key_func=lambda request: "all-web-voice")
+@limiter.limit("5/minute")
+def web_voice_advisory(
+    request: Request,
+    question: str = Query(..., max_length=500),
+    language: str = Query("en", pattern="^(en|hi|pa)$"),
+):
+    return voice_advisory.__wrapped__(request, question, language)
+
+
 def _latest_price_for(crop: str, mandi: str):
     """Best-effort latest reported price for crop+mandi, or None if that
     pair has no rows. Doesn't require the 30-point minimum load_series()

@@ -16,7 +16,7 @@ export default function VoicePage() {
     if (!question.trim()) return;
     setState('busy'); setError(''); setAudio('');
     try {
-      const res = await fetch(`/voice-advisory?${new URLSearchParams({ question, language: lang })}`, { method: 'POST' });
+      const res = await fetch(`/web/voice-advisory?${new URLSearchParams({ question, language: lang })}`, { method: 'POST' });
       if (!res.ok) {
         const body = await res.json().catch(() => ({}));
         throw new Error(typeof body.detail === 'string' ? body.detail : `Request failed (${res.status})`);

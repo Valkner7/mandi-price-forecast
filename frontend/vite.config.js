@@ -24,6 +24,7 @@ export default defineConfig({
       '/compare': 'http://127.0.0.1:8000',
       '/compare-advisory': 'http://127.0.0.1:8000',
       '/advisory': 'http://127.0.0.1:8000',
+      '/web': 'http://127.0.0.1:8000',
       '/voice-advisory': 'http://127.0.0.1:8000',
       '/sms': 'http://127.0.0.1:8000',
       '/whatsapp': 'http://127.0.0.1:8000',
