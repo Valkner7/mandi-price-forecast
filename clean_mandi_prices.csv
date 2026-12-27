@@ -248,6 +248,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Apple,Mansa,9400.0,
 2026-12-20,Apple,Mansa,9200.0,
 2026-12-23,Apple,Mansa,9300.0,
+2026-12-27,Apple,Mansa,9000.0,
 2026-09-09,Apple,Maur,10000.0,
 2026-09-10,Apple,Maur,9000.0,
 2026-09-23,Apple,Maur,9000.0,
@@ -479,6 +480,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Banana,Ahmedgarh,3160.0,
 2026-12-23,Banana,Ahmedgarh,3240.0,
 2026-12-26,Banana,Ahmedgarh,3300.0,
+2026-12-27,Banana,Ahmedgarh,3280.0,
 2026-09-10,Banana,Baghapurana,3000.0,
 2026-09-23,Banana,Baghapurana,3000.0,
 2026-09-24,Banana,Baghapurana,3000.0,
@@ -702,6 +704,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Banana,Mansa,1800.0,
 2026-12-20,Banana,Mansa,1780.0,
 2026-12-23,Banana,Mansa,1800.0,
+2026-12-27,Banana,Mansa,1750.0,
 2026-09-09,Banana,Maur,3800.0,
 2026-09-10,Banana,Maur,3500.0,
 2026-09-23,Banana,Maur,3300.0,
@@ -1086,6 +1089,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Bhindi(Ladies Finger),Mansa,5000.0,
 2026-12-20,Bhindi(Ladies Finger),Mansa,5000.0,
 2026-12-23,Bhindi(Ladies Finger),Mansa,5300.0,
+2026-12-27,Bhindi(Ladies Finger),Mansa,5200.0,
 2026-09-09,Bhindi(Ladies Finger),Mehatpur,2700.0,
 2026-09-10,Bhindi(Ladies Finger),Mehatpur,2800.0,
 2026-09-23,Bhindi(Ladies Finger),Mehatpur,3400.0,
@@ -1782,6 +1786,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Brinjal,Goraya,1000.0,
 2026-12-25,Brinjal,Goraya,1000.0,
 2026-12-26,Brinjal,Goraya,1000.0,
+2026-12-27,Brinjal,Goraya,900.0,
 2026-09-23,Brinjal,Gurdaspur,1500.0,
 2026-09-24,Brinjal,Gurdaspur,1400.0,
 2026-10-23,Brinjal,Gurdaspur,1800.0,
@@ -1922,6 +1927,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-11,Brinjal,Mansa,4550.0,
 2026-12-17,Brinjal,Mansa,3500.0,
 2026-12-23,Brinjal,Mansa,3500.0,
+2026-12-27,Brinjal,Mansa,3800.0,
 2026-09-09,Brinjal,Mehatpur,1400.0,
 2026-09-10,Brinjal,Mehatpur,1400.0,
 2026-09-24,Brinjal,Mehatpur,1900.0,
@@ -2235,6 +2241,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Cabbage,Goraya,800.0,
 2026-12-25,Cabbage,Goraya,800.0,
 2026-12-26,Cabbage,Goraya,800.0,
+2026-12-27,Cabbage,Goraya,700.0,
 2026-09-23,Cabbage,Gurdaspur,950.0,
 2026-12-16,Cabbage,Gurdaspur,750.0,
 2026-12-17,Cabbage,Gurdaspur,700.0,
@@ -2947,6 +2954,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Carrot,Goraya,1500.0,
 2026-12-25,Carrot,Goraya,1400.0,
 2026-12-26,Carrot,Goraya,1500.0,
+2026-12-27,Carrot,Goraya,1400.0,
 2026-12-16,Carrot,Gurdaspur,1950.0,
 2026-12-17,Carrot,Gurdaspur,1850.0,
 2026-12-22,Carrot,Gurdaspur,2200.0,
@@ -3012,6 +3020,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Carrot,Kharar,2000.0,
 2026-12-23,Carrot,Kharar,2000.0,
 2026-12-24,Carrot,Kharar,2000.0,
+2026-12-27,Carrot,Kharar,2000.0,
 2026-12-16,Carrot,Kurali,3500.0,
 2026-12-22,Carrot,Kurali,2800.0,
 2026-12-24,Carrot,Kurali,3100.0,
@@ -3071,6 +3080,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Carrot,Mansa,1500.0,
 2026-12-20,Carrot,Mansa,1500.0,
 2026-12-23,Carrot,Mansa,1300.0,
+2026-12-27,Carrot,Mansa,1300.0,
 2026-11-11,Carrot,Mehatpur,2400.0,
 2026-11-17,Carrot,Mehatpur,2400.0,
 2026-12-23,Carrot,Mehatpur,1400.0,
@@ -3154,6 +3164,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Carrot,Phillaur(Apra Mandi),2000.0,
 2026-12-19,Carrot,Phillaur(Apra Mandi),2000.0,
 2026-12-23,Carrot,Phillaur(Apra Mandi),2000.0,
+2026-12-27,Carrot,Phillaur(Apra Mandi),2000.0,
 2026-09-23,Carrot,Quadian,3500.0,
 2026-10-19,Carrot,Quadian,2900.0,
 2026-10-23,Carrot,Quadian,2900.0,
@@ -3272,6 +3283,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Cauliflower,Ahmedgarh,1000.0,
 2026-12-23,Cauliflower,Ahmedgarh,1150.0,
 2026-12-26,Cauliflower,Ahmedgarh,1360.0,
+2026-12-27,Cauliflower,Ahmedgarh,1600.0,
 2026-08-17,Cauliflower,Ajnala,3900.0,
 2026-09-24,Cauliflower,Baghapurana,3500.0,
 2026-09-10,Cauliflower,Balachaur,4000.0,
@@ -3456,6 +3468,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Cauliflower,Goraya,800.0,
 2026-12-25,Cauliflower,Goraya,500.0,
 2026-12-26,Cauliflower,Goraya,700.0,
+2026-12-27,Cauliflower,Goraya,700.0,
 2026-09-23,Cauliflower,Gurdaspur,3200.0,
 2026-09-24,Cauliflower,Gurdaspur,3000.0,
 2026-10-23,Cauliflower,Gurdaspur,2750.0,
@@ -3499,9 +3512,11 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Cauliflower,Kalanaur,3800.0,
 2026-12-24,Cauliflower,Kalanaur,3800.0,
 2026-12-25,Cauliflower,Kalanaur,3800.0,
+2026-12-27,Cauliflower,Kalanaur,3800.0,
 2026-12-16,Cauliflower,Kapurthala,2500.0,
 2026-12-23,Cauliflower,Kapurthala,1800.0,
 2026-12-25,Cauliflower,Kapurthala,1800.0,
+2026-12-27,Cauliflower,Kapurthala,1800.0,
 2026-10-18,Cauliflower,Khadur Sahib(Fetehabad),3000.0,
 2026-10-29,Cauliflower,Khadur Sahib(Fetehabad),1200.0,
 2026-11-04,Cauliflower,Khadur Sahib(Fetehabad),1500.0,
@@ -3541,6 +3556,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Cauliflower,Kharar,1500.0,
 2026-12-23,Cauliflower,Kharar,1500.0,
 2026-12-24,Cauliflower,Kharar,1500.0,
+2026-12-27,Cauliflower,Kharar,1500.0,
 2026-09-09,Cauliflower,Kurali,4700.0,
 2026-09-10,Cauliflower,Kurali,4600.0,
 2026-09-23,Cauliflower,Kurali,4800.0,
@@ -3624,6 +3640,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Cauliflower,Mansa,1300.0,
 2026-12-20,Cauliflower,Mansa,1400.0,
 2026-12-23,Cauliflower,Mansa,1320.0,
+2026-12-27,Cauliflower,Mansa,1200.0,
 2026-10-23,Cauliflower,Maur,3000.0,
 2026-10-19,Cauliflower,Mehatpur,3400.0,
 2026-10-23,Cauliflower,Mehatpur,3700.0,
@@ -3760,6 +3777,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Cauliflower,Phillaur(Apra Mandi),1000.0,
 2026-12-19,Cauliflower,Phillaur(Apra Mandi),1000.0,
 2026-12-23,Cauliflower,Phillaur(Apra Mandi),1500.0,
+2026-12-27,Cauliflower,Phillaur(Apra Mandi),1500.0,
 2026-09-23,Cauliflower,Quadian,3300.0,
 2026-10-19,Cauliflower,Quadian,4400.0,
 2026-10-23,Cauliflower,Quadian,3900.0,
@@ -4348,6 +4366,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Cucumbar(Kheera),Goraya,2100.0,
 2026-12-25,Cucumbar(Kheera),Goraya,2400.0,
 2026-12-26,Cucumbar(Kheera),Goraya,2400.0,
+2026-12-27,Cucumbar(Kheera),Goraya,1500.0,
 2026-09-23,Cucumbar(Kheera),Gurdaspur,1800.0,
 2026-09-24,Cucumbar(Kheera),Gurdaspur,2000.0,
 2026-10-23,Cucumbar(Kheera),Gurdaspur,1650.0,
@@ -5013,6 +5032,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Garlic,Mansa,17000.0,
 2026-12-20,Garlic,Mansa,16900.0,
 2026-12-23,Garlic,Mansa,17800.0,
+2026-12-27,Garlic,Mansa,17000.0,
 2026-12-22,Garlic,Moga,20000.0,
 2026-09-09,Garlic,Mukerian(Talwara),12500.0,
 2026-09-23,Garlic,Muktsar,11000.0,
@@ -5429,6 +5449,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Grapes,Mansa,10900.0,
 2026-12-20,Grapes,Mansa,9900.0,
 2026-12-23,Grapes,Mansa,10000.0,
+2026-12-27,Grapes,Mansa,9500.0,
 2026-09-24,Grapes,Muktsar,8000.0,
 2026-09-10,Grapes,Nabha,5000.0,
 2026-12-16,Grapes,Nabha,12100.0,
@@ -5683,6 +5704,7 @@ date,crop,mandi,price,arrival_qty
 2026-09-23,Green Chilli,Kalanaur,2550.0,
 2026-12-17,Green Chilli,Kalanaur,2100.0,
 2026-12-26,Green Chilli,Kalanaur,2100.0,
+2026-12-27,Green Chilli,Kalanaur,2100.0,
 2026-09-09,Green Chilli,Khamano,3500.0,
 2026-09-23,Green Chilli,Khamano,4000.0,
 2026-09-24,Green Chilli,Khamano,3500.0,
@@ -5719,6 +5741,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Green Chilli,Kharar,3000.0,
 2026-12-23,Green Chilli,Kharar,3000.0,
 2026-12-24,Green Chilli,Kharar,3000.0,
+2026-12-27,Green Chilli,Kharar,3000.0,
 2026-09-09,Green Chilli,Kurali,4000.0,
 2026-09-10,Green Chilli,Kurali,4100.0,
 2026-09-23,Green Chilli,Kurali,4200.0,
@@ -5900,6 +5923,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Green Chilli,Phillaur(Apra Mandi),4000.0,
 2026-12-19,Green Chilli,Phillaur(Apra Mandi),4000.0,
 2026-12-23,Green Chilli,Phillaur(Apra Mandi),4000.0,
+2026-12-27,Green Chilli,Phillaur(Apra Mandi),4500.0,
 2026-09-09,Green Chilli,Quadian,2400.0,
 2026-09-10,Green Chilli,Quadian,2400.0,
 2026-09-23,Green Chilli,Quadian,2400.0,
@@ -6156,6 +6180,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Guava,Mansa,3300.0,
 2026-12-20,Guava,Mansa,3200.0,
 2026-12-23,Guava,Mansa,3400.0,
+2026-12-27,Guava,Mansa,3600.0,
 2026-12-22,Guava,Moga,3500.0,
 2026-12-24,Guava,Moga,3000.0,
 2026-12-19,Guava,Morinda,4000.0,
@@ -6259,6 +6284,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-20,Kinnow,Abohar,1650.0,
 2026-12-23,Kinnow,Abohar,1600.0,
 2026-12-25,Kinnow,Abohar,1625.0,
+2026-12-27,Kinnow,Abohar,1600.0,
 2026-12-17,Kinnow,Banur,3800.0,
 2026-12-16,Kinnow,Bassi Pathana,4000.0,
 2026-12-17,Kinnow,Bassi Pathana,4000.0,
@@ -6296,6 +6322,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Kinnow,Kharar,3000.0,
 2026-12-23,Kinnow,Kharar,3000.0,
 2026-12-24,Kinnow,Kharar,3000.0,
+2026-12-27,Kinnow,Kharar,3000.0,
 2026-12-16,Kinnow,Lehra Gaga,3700.0,
 2026-12-19,Kinnow,Lehra Gaga,4000.0,
 2026-12-22,Kinnow,Lehra Gaga,4000.0,
@@ -6518,6 +6545,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Lemon,Mansa,6400.0,
 2026-12-17,Lemon,Mansa,5200.0,
 2026-12-23,Lemon,Mansa,5500.0,
+2026-12-27,Lemon,Mansa,4900.0,
 2026-08-17,Lemon,Nabha,3400.0,
 2026-09-23,Lemon,Nabha,10300.0,
 2026-11-04,Lemon,Nabha,5000.0,
@@ -6636,6 +6664,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Methi(Leaves),Goraya,1000.0,
 2026-12-25,Methi(Leaves),Goraya,800.0,
 2026-12-26,Methi(Leaves),Goraya,900.0,
+2026-12-27,Methi(Leaves),Goraya,900.0,
 2026-12-22,Methi(Leaves),Gurdaspur,1100.0,
 2026-12-23,Methi(Leaves),Gurdaspur,2500.0,
 2026-12-24,Methi(Leaves),Gurdaspur,1500.0,
@@ -6690,6 +6719,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Methi(Leaves),Phillaur(Apra Mandi),1000.0,
 2026-12-19,Methi(Leaves),Phillaur(Apra Mandi),1000.0,
 2026-12-23,Methi(Leaves),Phillaur(Apra Mandi),1000.0,
+2026-12-27,Methi(Leaves),Phillaur(Apra Mandi),1000.0,
 2026-12-23,Methi(Leaves),Sangrur,1200.0,
 2026-12-24,Methi(Leaves),Sangrur,1200.0,
 2026-12-17,Methi(Leaves),Shahkot,400.0,
@@ -6839,6 +6869,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Mousambi(Sweet Lime),Mansa,3400.0,
 2026-12-20,Mousambi(Sweet Lime),Mansa,3100.0,
 2026-12-23,Mousambi(Sweet Lime),Mansa,3200.0,
+2026-12-27,Mousambi(Sweet Lime),Mansa,3500.0,
 2026-10-19,Mousambi(Sweet Lime),Mukerian(Talwara),4500.0,
 2026-09-23,Mousambi(Sweet Lime),Muktsar,4200.0,
 2026-09-24,Mousambi(Sweet Lime),Muktsar,4200.0,
@@ -6943,6 +6974,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Mushroom,Mansa,9700.0,
 2026-12-20,Mushroom,Mansa,9400.0,
 2026-12-23,Mushroom,Mansa,10300.0,
+2026-12-27,Mushroom,Mansa,9300.0,
 2026-10-19,Mushroom,Sirhind,11500.0,
 2026-11-11,Mushroom,Sirhind,11100.0,
 2026-11-17,Mushroom,Sirhind,11500.0,
@@ -7260,6 +7292,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Onion,Ahmedgarh,3300.0,
 2026-12-23,Onion,Ahmedgarh,2800.0,
 2026-12-26,Onion,Ahmedgarh,2900.0,
+2026-12-27,Onion,Ahmedgarh,3000.0,
 2023-12-19,Onion,Ajnala,1600.0,
 2024-01-18,Onion,Ajnala,1400.0,
 2024-01-19,Onion,Ajnala,2200.0,
@@ -13319,6 +13352,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Onion,Goraya,2600.0,
 2026-12-25,Onion,Goraya,2700.0,
 2026-12-26,Onion,Goraya,2700.0,
+2026-12-27,Onion,Goraya,2900.0,
 2025-11-21,Onion,Gurdaspur,1300.0,12.5
 2025-11-24,Onion,Gurdaspur,1300.0,12.3
 2025-11-26,Onion,Gurdaspur,1500.0,11.5
@@ -15300,6 +15334,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Onion,Kharar,2700.0,
 2026-12-23,Onion,Kharar,2700.0,
 2026-12-24,Onion,Kharar,2700.0,
+2026-12-27,Onion,Kharar,2500.0,
 2026-01-30,Onion,Kotkapura,1900.0,20.0
 2025-11-11,Onion,Kurali,1700.0,2.5
 2025-11-13,Onion,Kurali,1650.0,3.0
@@ -17305,6 +17340,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Onion,Mansa,3200.0,
 2026-12-20,Onion,Mansa,3200.0,
 2026-12-23,Onion,Mansa,3000.0,
+2026-12-27,Onion,Mansa,3000.0,
 2025-11-12,Onion,Maur,1600.0,0.4
 2026-05-11,Onion,Maur,1600.0,0.3
 2026-05-13,Onion,Maur,1600.0,0.2
@@ -20740,6 +20776,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Onion,Phillaur(Apra Mandi),3000.0,
 2026-12-19,Onion,Phillaur(Apra Mandi),3000.0,
 2026-12-23,Onion,Phillaur(Apra Mandi),2500.0,
+2026-12-27,Onion,Phillaur(Apra Mandi),2500.0,
 2025-11-19,Onion,Quadian,1350.0,2.0
 2025-11-21,Onion,Quadian,1250.0,2.5
 2025-11-26,Onion,Quadian,1250.0,2.5
@@ -25870,6 +25907,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-04,Orange,Mansa,8700.0,
 2026-12-17,Orange,Mansa,6000.0,
 2026-12-20,Orange,Mansa,5200.0,
+2026-12-27,Orange,Mansa,5500.0,
 2026-12-22,Orange,Mukerian(Talwara),4000.0,
 2026-12-24,Orange,Mukerian(Talwara),4000.0,
 2026-11-04,Orange,Nabha,7000.0,
@@ -26492,6 +26530,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-11,Papaya,Mansa,3000.0,
 2026-12-17,Papaya,Mansa,2800.0,
 2026-12-20,Papaya,Mansa,2500.0,
+2026-12-27,Papaya,Mansa,2700.0,
 2026-12-19,Papaya,Morinda,4000.0,
 2026-12-23,Papaya,Morinda,4000.0,
 2026-12-24,Papaya,Morinda,4000.0,
@@ -26683,6 +26722,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-11,Pea Pod/Pea Cod/हरी मटर,Patti,300.0,
 2026-12-17,Pea Pod/Pea Cod/हरी मटर,Phillaur(Apra Mandi),3000.0,
 2026-12-19,Pea Pod/Pea Cod/हरी मटर,Phillaur(Apra Mandi),3000.0,
+2026-12-27,Pea Pod/Pea Cod/हरी मटर,Phillaur(Apra Mandi),4500.0,
 2026-12-16,Pea Pod/Pea Cod/हरी मटर,Samrala,2500.0,
 2026-12-23,Pea Pod/Pea Cod/हरी मटर,Samrala,2200.0,
 2026-10-23,Pea Pod/Pea Cod/हरी मटर,Zira,9000.0,
@@ -26821,6 +26861,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Peas Wet,Kharar,3000.0,
 2026-12-23,Peas Wet,Kharar,3000.0,
 2026-12-24,Peas Wet,Kharar,3000.0,
+2026-12-27,Peas Wet,Kharar,3000.0,
 2026-10-19,Peas Wet,Lalru,11000.0,
 2026-10-23,Peas Wet,Lalru,10000.0,
 2026-11-04,Peas Wet,Lalru,8700.0,
@@ -26952,6 +26993,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-11,Pineapple,Mansa,5200.0,
 2026-12-20,Pineapple,Mansa,3500.0,
 2026-12-23,Pineapple,Mansa,3400.0,
+2026-12-27,Pineapple,Mansa,4000.0,
 2026-09-23,Pineapple,Pathankot,3300.0,
 2026-08-17,Pineapple,Patiala,2100.0,
 2026-09-09,Pineapple,Patiala,4700.0,
@@ -27167,6 +27209,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Pomegranate,Mansa,10000.0,
 2026-12-20,Pomegranate,Mansa,10000.0,
 2026-12-23,Pomegranate,Mansa,10800.0,
+2026-12-27,Pomegranate,Mansa,9800.0,
 2026-09-09,Pomegranate,Mukerian,11000.0,
 2026-09-10,Pomegranate,Mukerian,11000.0,
 2026-09-23,Pomegranate,Mukerian,12000.0,
@@ -27690,6 +27733,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Potato,Ahmedgarh,640.0,
 2026-12-23,Potato,Ahmedgarh,700.0,
 2026-12-26,Potato,Ahmedgarh,800.0,
+2026-12-27,Potato,Ahmedgarh,750.0,
 2026-06-03,Potato,Ajnala,750.0,0.9
 2026-07-31,Potato,Ajnala,1000.0,5.0
 2026-08-07,Potato,Ajnala,650.0,5.0
@@ -33791,6 +33835,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Potato,Goraya,800.0,
 2026-12-25,Potato,Goraya,800.0,
 2026-12-26,Potato,Goraya,800.0,
+2026-12-27,Potato,Goraya,700.0,
 2025-11-21,Potato,Gurdaspur,800.0,12.5
 2025-11-24,Potato,Gurdaspur,800.0,10.8
 2025-11-26,Potato,Gurdaspur,700.0,10.6
@@ -35898,6 +35943,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Potato,Kharar,700.0,
 2026-12-23,Potato,Kharar,700.0,
 2026-12-24,Potato,Kharar,700.0,
+2026-12-27,Potato,Kharar,700.0,
 2026-02-05,Potato,Kot ise Khan,600.0,0.01
 2026-02-06,Potato,Kot ise Khan,400.0,0.01
 2026-02-11,Potato,Kot ise Khan,500.0,0.01
@@ -38232,6 +38278,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Potato,Mansa,600.0,
 2026-12-20,Potato,Mansa,635.0,
 2026-12-23,Potato,Mansa,500.0,
+2026-12-27,Potato,Mansa,570.0,
 2025-11-07,Potato,Maur,1200.0,0.5
 2025-11-12,Potato,Maur,1200.0,0.1
 2026-05-08,Potato,Maur,550.0,1.2
@@ -41780,6 +41827,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Potato,Phillaur(Apra Mandi),1000.0,
 2026-12-19,Potato,Phillaur(Apra Mandi),1000.0,
 2026-12-23,Potato,Phillaur(Apra Mandi),1000.0,
+2026-12-27,Potato,Phillaur(Apra Mandi),1000.0,
 2025-11-19,Potato,Quadian,1000.0,2.2
 2025-11-21,Potato,Quadian,950.0,2.3
 2025-11-26,Potato,Quadian,850.0,2.2
@@ -47685,6 +47733,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Raddish,Ahmedgarh,1200.0,
 2026-12-23,Raddish,Ahmedgarh,1300.0,
 2026-12-26,Raddish,Ahmedgarh,1400.0,
+2026-12-27,Raddish,Ahmedgarh,1350.0,
 2026-08-17,Raddish,Amritsar(Amritsar Mewa Mandi),600.0,
 2026-10-19,Raddish,Amritsar(Amritsar Mewa Mandi),400.0,
 2026-10-23,Raddish,Amritsar(Amritsar Mewa Mandi),200.0,
@@ -47819,6 +47868,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-24,Raddish,Goraya,600.0,
 2026-12-25,Raddish,Goraya,700.0,
 2026-12-26,Raddish,Goraya,700.0,
+2026-12-27,Raddish,Goraya,600.0,
 2026-09-23,Raddish,Gurdaspur,1800.0,
 2026-09-24,Raddish,Gurdaspur,1800.0,
 2026-10-23,Raddish,Gurdaspur,1800.0,
@@ -47857,6 +47907,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-20,Raddish,Kalanaur,1700.0,
 2026-12-22,Raddish,Kalanaur,1700.0,
 2026-12-24,Raddish,Kalanaur,1700.0,
+2026-12-27,Raddish,Kalanaur,1700.0,
 2026-12-20,Raddish,Kapurthala,600.0,
 2026-09-24,Raddish,Khadur Sahib(Fetehabad),1200.0,
 2026-10-18,Raddish,Khadur Sahib(Fetehabad),1200.0,
@@ -47895,6 +47946,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Raddish,Kharar,1200.0,
 2026-12-23,Raddish,Kharar,1200.0,
 2026-12-24,Raddish,Kharar,1200.0,
+2026-12-27,Raddish,Kharar,1200.0,
 2026-12-16,Raddish,Kurali,1600.0,
 2026-12-22,Raddish,Kurali,1700.0,
 2026-12-24,Raddish,Kurali,1800.0,
@@ -47962,6 +48014,7 @@ date,crop,mandi,price,arrival_qty
 2026-11-11,Raddish,Mansa,4565.0,
 2026-12-17,Raddish,Mansa,3000.0,
 2026-12-23,Raddish,Mansa,2900.0,
+2026-12-27,Raddish,Mansa,2900.0,
 2026-09-23,Raddish,Mehatpur,1700.0,
 2026-09-24,Raddish,Mehatpur,1400.0,
 2026-10-23,Raddish,Mehatpur,1900.0,
@@ -48084,6 +48137,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Raddish,Phillaur(Apra Mandi),1000.0,
 2026-12-19,Raddish,Phillaur(Apra Mandi),1000.0,
 2026-12-23,Raddish,Phillaur(Apra Mandi),1000.0,
+2026-12-27,Raddish,Phillaur(Apra Mandi),1000.0,
 2026-12-16,Raddish,Quadian,800.0,
 2026-12-22,Raddish,Quadian,1100.0,
 2026-12-23,Raddish,Quadian,900.0,
@@ -48429,6 +48483,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Spinach,Goraya,800.0,
 2026-12-25,Spinach,Goraya,700.0,
 2026-12-26,Spinach,Goraya,600.0,
+2026-12-27,Spinach,Goraya,709.0,
 2026-12-16,Spinach,Gurdaspur,1450.0,
 2026-12-17,Spinach,Gurdaspur,1400.0,
 2026-12-22,Spinach,Gurdaspur,1500.0,
@@ -48476,6 +48531,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Spinach,Kharar,1500.0,
 2026-12-23,Spinach,Kharar,1500.0,
 2026-12-24,Spinach,Kharar,1500.0,
+2026-12-27,Spinach,Kharar,1500.0,
 2026-09-10,Spinach,Lalru,2560.0,
 2026-09-23,Spinach,Lalru,2600.0,
 2026-09-24,Spinach,Lalru,3200.0,
@@ -48573,6 +48629,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Spinach,Phillaur,1000.0,
 2026-12-19,Spinach,Phillaur,1000.0,
 2026-12-23,Spinach,Phillaur,1000.0,
+2026-12-27,Spinach,Phillaur,1000.0,
 2026-10-18,Spinach,Phillaur(Apra Mandi),2000.0,
 2026-10-23,Spinach,Phillaur(Apra Mandi),1000.0,
 2026-11-04,Spinach,Phillaur(Apra Mandi),1000.0,
@@ -49170,6 +49227,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Tomato,Ahmedgarh,1800.0,
 2026-12-23,Tomato,Ahmedgarh,2000.0,
 2026-12-26,Tomato,Ahmedgarh,2200.0,
+2026-12-27,Tomato,Ahmedgarh,2100.0,
 2026-06-03,Tomato,Ajnala,3700.0,0.2
 2026-08-05,Tomato,Ajnala,1500.0,1.8
 2026-08-17,Tomato,Ajnala,2700.0,0.1
@@ -53320,6 +53378,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-19,Tomato,Goraya,2200.0,
 2026-12-25,Tomato,Goraya,2200.0,
 2026-12-26,Tomato,Goraya,2300.0,
+2026-12-27,Tomato,Goraya,2200.0,
 2025-11-21,Tomato,Gurdaspur,3500.0,0.6
 2025-11-24,Tomato,Gurdaspur,3000.0,2.6
 2025-11-26,Tomato,Gurdaspur,3500.0,2.8
@@ -54778,6 +54837,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Tomato,Kharar,2500.0,
 2026-12-23,Tomato,Kharar,2500.0,
 2026-12-24,Tomato,Kharar,2500.0,
+2026-12-27,Tomato,Kharar,2500.0,
 2025-11-11,Tomato,Kurali,3000.0,0.7
 2025-11-13,Tomato,Kurali,2300.0,1.6
 2025-11-18,Tomato,Kurali,1900.0,1.0
@@ -56190,6 +56250,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Tomato,Mansa,3000.0,
 2026-12-20,Tomato,Mansa,3000.0,
 2026-12-23,Tomato,Mansa,3000.0,
+2026-12-27,Tomato,Mansa,3000.0,
 2026-07-09,Tomato,Maur,2800.0,0.4
 2026-07-13,Tomato,Maur,2800.0,0.35
 2026-07-16,Tomato,Maur,3200.0,0.3
@@ -58762,6 +58823,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-17,Tomato,Phillaur(Apra Mandi),2000.0,
 2026-12-19,Tomato,Phillaur(Apra Mandi),2000.0,
 2026-12-23,Tomato,Phillaur(Apra Mandi),2000.0,
+2026-12-27,Tomato,Phillaur(Apra Mandi),2000.0,
 2025-11-19,Tomato,Quadian,2550.0,0.4
 2025-11-26,Tomato,Quadian,2450.0,0.4
 2025-11-27,Tomato,Quadian,2350.0,0.4
