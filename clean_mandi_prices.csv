@@ -1189,6 +1189,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Bhindi(Ladies Finger),Rayya,590.0,
 2026-12-24,Bhindi(Ladies Finger),Rayya,589.0,
 2026-12-25,Bhindi(Ladies Finger),Rayya,587.0,
+2026-12-29,Bhindi(Ladies Finger),Rayya,582.0,
 2026-09-24,Bhindi(Ladies Finger),Samrala,2800.0,
 2026-10-19,Bhindi(Ladies Finger),Samrala,2500.0,
 2026-11-04,Bhindi(Ladies Finger),Samrala,2500.0,
@@ -2080,6 +2081,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Brinjal,Rayya,1206.0,
 2026-12-24,Brinjal,Rayya,1742.0,
 2026-12-25,Brinjal,Rayya,1206.0,
+2026-12-29,Brinjal,Rayya,1204.0,
 2026-09-09,Brinjal,Ropar,2000.0,
 2026-09-10,Brinjal,Ropar,1800.0,
 2026-09-23,Brinjal,Ropar,2000.0,
@@ -3200,6 +3202,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Carrot,Rayya,1630.0,
 2026-12-24,Carrot,Rayya,1625.0,
 2026-12-25,Carrot,Rayya,1628.0,
+2026-12-29,Carrot,Rayya,1625.0,
 2026-09-23,Carrot,Ropar,2400.0,
 2026-09-24,Carrot,Ropar,2200.0,
 2026-10-19,Carrot,Ropar,2500.0,
@@ -3833,6 +3836,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Cauliflower,Rayya,2768.0,
 2026-12-24,Cauliflower,Rayya,2758.0,
 2026-12-25,Cauliflower,Rayya,2745.0,
+2026-12-29,Cauliflower,Rayya,2745.0,
 2026-09-09,Cauliflower,Ropar,4000.0,
 2026-09-10,Cauliflower,Ropar,4200.0,
 2026-09-23,Cauliflower,Ropar,4000.0,
@@ -5971,6 +5975,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Green Chilli,Rayya,940.0,
 2026-12-24,Green Chilli,Rayya,942.0,
 2026-12-25,Green Chilli,Rayya,941.0,
+2026-12-29,Green Chilli,Rayya,932.0,
 2026-09-09,Green Chilli,Ropar,3200.0,
 2026-09-10,Green Chilli,Ropar,3200.0,
 2026-09-23,Green Chilli,Ropar,3600.0,
@@ -23062,6 +23067,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-19,Onion,Rayya,4000.0,
 2026-12-24,Onion,Rayya,3995.0,
 2026-12-25,Onion,Rayya,3992.0,
+2026-12-29,Onion,Rayya,3990.0,
 2025-11-10,Onion,Ropar,1800.0,105.0
 2025-11-11,Onion,Ropar,1600.0,60.0
 2025-11-12,Onion,Ropar,1600.0,5.0
@@ -26920,6 +26926,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-16,Peas Wet,Rayya,2380.0,
 2026-12-19,Peas Wet,Rayya,2419.0,
 2026-12-24,Peas Wet,Rayya,2410.0,
+2026-12-29,Peas Wet,Rayya,3985.0,
 2026-10-29,Peas Wet,Sahnewal,6200.0,
 2026-11-04,Peas Wet,Sahnewal,9000.0,
 2026-12-17,Peas Wet,Sahnewal,3000.0,
@@ -44305,6 +44312,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Potato,Rayya,669.0,
 2026-12-24,Potato,Rayya,670.0,
 2026-12-25,Potato,Rayya,667.0,
+2026-12-29,Potato,Rayya,662.0,
 2025-11-07,Potato,Ropar,1200.0,175.0
 2025-11-10,Potato,Ropar,1200.0,160.0
 2025-11-11,Potato,Ropar,1200.0,130.0
@@ -48177,6 +48185,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Raddish,Rayya,1950.0,
 2026-12-24,Raddish,Rayya,1952.0,
 2026-12-25,Raddish,Rayya,1948.0,
+2026-12-29,Raddish,Rayya,1947.0,
 2026-09-23,Raddish,Ropar,3200.0,
 2026-09-24,Raddish,Ropar,3200.0,
 2026-10-19,Raddish,Ropar,1200.0,
@@ -60125,6 +60134,7 @@ date,crop,mandi,price,arrival_qty
 2026-12-22,Tomato,Rayya,637.0,
 2026-12-24,Tomato,Rayya,628.0,
 2026-12-25,Tomato,Rayya,630.0,
+2026-12-29,Tomato,Rayya,625.0,
 2025-11-22,Tomato,Ropar,5500.0,7.0
 2025-11-25,Tomato,Ropar,6500.0,5.0
 2025-11-26,Tomato,Ropar,6200.0,7.0
